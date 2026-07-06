@@ -1,0 +1,11 @@
+{
+  "name": "keenranger/skills",
+  "description": "Personal agent skills for Codex, OpenClaw, and Claude-style agents.",
+  "skills": [
+    {
+      "name": "luma-events",
+      "path": "skills/luma-events",
+      "description": "Find, inspect, rank, and safely act on Lu.ma events."
+    }
+  ]
+}

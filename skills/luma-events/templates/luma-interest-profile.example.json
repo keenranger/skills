@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-07-06T20:00:00+09:00",
+  "freshness_days": 7,
+  "source_notes": [
+    "Synthetic example only",
+    "Replace with approved local memory summaries outside the public repo"
+  ],
+  "privacy_boundary": {
+    "safe_to_publish": "This schema and fake sample values.",
+    "keep_local_private": [
+      "real generated interest profile",
+      "raw memory search output",
+      "raw music or listening history",
+      "calendar availability",
+      "tickets, QR codes, cookies, API keys"
+    ]
+  },
+  "locations": [
+    {
+      "name": "Seoul",
+      "weight": 1.0,
+      "reason": "example home city"
+    },
+    {
+      "name": "San Francisco Bay Area",
+      "weight": 0.6,
+      "reason": "example travel or builder-community hub"
+    }
+  ],
+  "interest_vectors": [
+    {
+      "key": "ai_agent_builder",
+      "weight": 1.0,
+      "keywords": [
+        "AI agents",
+        "LLM",
+        "multi-agent systems",
+        "developer tools",
+        "MCP",
+        "hackathon",
+        "builder meetup"
+      ],
+      "luma_categories": [
+        "ai",
+        "tech"
+      ],
+      "good_formats": [
+        "technical talk",
+        "demo night",
+        "builder meetup",
+        "hackathon"
+      ]
+    },
+    {
+      "key": "music_and_culture",
+      "weight": 0.45,
+      "keywords": [
+        "jazz",
+        "electronic music",
+        "film",
+        "design culture"
+      ],
+      "luma_categories": [
+        "arts",
+        "music"
+      ]
+    }
+  ],
+  "avoid_or_downrank": [
+    "generic networking with no clear builder signal",
+    "events with unclear host or location",
+    "stale pages with closed RSVP"
+  ],
+  "time_windows": [
+    {
+      "label": "next_two_weeks",
+      "start": "now",
+      "end": "+14d",
+      "timezone": "Asia/Seoul"
+    }
+  ],
+  "query_plan": [
+    {
+      "surface": "luma_city",
+      "url": "https://luma.com/seoul?k=p",
+      "why": "local in-person discovery"
+    },
+    {
+      "surface": "luma_category",
+      "url": "https://luma.com/ai?k=t",
+      "why": "AI and builder events"
+    },
+    {
+      "surface": "web_search",
+      "query": "site:luma.com Seoul AI agents meetup",
+      "why": "find indexed event pages and calendars"
+    }
+  ]
+}

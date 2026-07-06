@@ -1,0 +1,10 @@
+# Local/private state. Keep real profiles and account data out of this public repo.
+state/
+*.local.json
+*.secret.json
+.env
+.env.*
+
+# OS/editor noise.
+.DS_Store
+*.swp

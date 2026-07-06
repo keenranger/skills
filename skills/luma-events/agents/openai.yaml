@@ -1,0 +1,4 @@
+interface:
+  display_name: "Luma Events"
+  short_description: "Find and handle Luma events safely"
+  default_prompt: "Use $luma-events to find high-fit Luma events from a public-safe interest profile."
