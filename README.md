@@ -18,6 +18,16 @@ skills/
 catalog.json
 ```
 
+## Validation
+
+Run the public-boundary and catalog checks before publishing a new skill:
+
+```bash
+uv run --with pyyaml python scripts/validate.py
+```
+
+The same check runs on GitHub Actions for pushes and pull requests.
+
 ## Privacy Boundary
 
 Keep this repository generic and safe to publish.
